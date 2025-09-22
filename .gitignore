@@ -1,0 +1,11 @@
+__pycache__
+images
+templates
+menu.json
+build
+dist
+create_gif
+test.py
+todo.md
+tutorial_files
+tutorial.html
