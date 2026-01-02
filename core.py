@@ -15,8 +15,8 @@ from pathlib import Path
 VERSION = "0.3.3"
 TEMPLATES_DIR = "templates"
 IMAGES_DIR = "images"
-ICON_PATH = "src/ai.ico"
-AI_IMAGE_PATH = "src/ai.png"
+ICON_PATH = "assets/ai.ico"
+AI_IMAGE_PATH = "assets/ai.png"
 
 
 class Helper(ctk.CTk):

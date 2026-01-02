@@ -8,7 +8,7 @@ import shutil as sh
 from PIL import Image, ImageTk
 from itertools import count, cycle
 from functions import get_image, make_topmost, prettify_filename, update_template, get_screen_size
-from hwpapi.dataclasses import CharShape, ParaShape
+from hwpapi.classes import CharShape, ParaShape
 from hwpapi.core import App
 from uuid import uuid1
 

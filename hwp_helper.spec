@@ -1,31 +1,25 @@
 # -*- mode: python ; coding: utf-8 -*-
 
 
-block_cipher = None
-
-
 a = Analysis(
     ['hwp_helper.py'],
     pathex=[],
     binaries=[],
-    datas=[('c:/users/freed/.pyenv/pyenv-win/versions/3.10.1/lib/site-packages/customtkinter', 'customtkinter'), ('src', 'src')],
+    datas=[('C:/Users/freed/miniconda3/Lib/site-packages/customtkinter', 'customtkinter'), ('assets', 'assets')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
     excludes=[],
-    win_no_prefer_redirects=False,
-    win_private_assemblies=False,
-    cipher=block_cipher,
     noarchive=False,
+    optimize=0,
 )
-pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+pyz = PYZ(a.pure)
 
 exe = EXE(
     pyz,
     a.scripts,
     a.binaries,
-    a.zipfiles,
     a.datas,
     [],
     name='hwp_helper',
@@ -41,5 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['src\\ai.ico'],
+    icon=['assets\\ai.ico'],
 )
