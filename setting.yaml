@@ -1,0 +1,288 @@
+app_width: 800
+font_styles:
+  a5ed4b1a-e77e-11f0-b1be-5084928a150f:
+  - Bold: 0
+    DiacSymMark: 0
+    Emboss: 0
+    Engrave: 0
+    FaceNameHangul: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameHanja: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameJapanese: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameLatin: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameOther: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameSymbol: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameUser: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FontTypeHangul: 1
+    FontTypeHanja: 1
+    FontTypeJapanese: 1
+    FontTypeLatin: 1
+    FontTypeOther: 1
+    FontTypeSymbol: 1
+    FontTypeUser: 1
+    Height: 1400
+    Italic: 0
+    OffsetHangul: 0
+    OffsetHanja: 0
+    OffsetJapanese: 0
+    OffsetLatin: 0
+    OffsetOther: 0
+    OffsetSymbol: 0
+    OffsetUser: 0
+    OutlineType: 0
+    RatioHangul: 105
+    RatioHanja: 105
+    RatioJapanese: 105
+    RatioLatin: 105
+    RatioOther: 105
+    RatioSymbol: 105
+    RatioUser: 105
+    ShadeColor: 4294967295
+    ShadowColor: 12632256
+    ShadowOffsetX: 10
+    ShadowOffsetY: 10
+    ShadowType: 0
+    SizeHangul: 100
+    SizeHanja: 100
+    SizeJapanese: 100
+    SizeLatin: 100
+    SizeOther: 100
+    SizeSymbol: 100
+    SizeUser: 100
+    SmallCaps: 0
+    SpacingHangul: 3
+    SpacingHanja: 3
+    SpacingJapanese: 3
+    SpacingLatin: 3
+    SpacingOther: 3
+    SpacingSymbol: 3
+    SpacingUser: 3
+    StrikeOutType: 0
+    SubScript: 0
+    SuperScript: 0
+    TextColor: 16711680
+    UnderlineColor: 0
+    UnderlineShape: 0
+    UnderlineType: 0
+    UseFontSpace: 1
+    UseKerning: 0
+  - AlignType: 1
+    BorderConnect: 1
+    BorderOffsetBottom: 0
+    BorderOffsetLeft: 0
+    BorderOffsetRight: 0
+    BorderOffsetTop: 0
+    BorderText: 0
+    BreakLatinWord: 0
+    BreakNonLatinWord: 1
+    Bullet: null
+    Condense: 0
+    FontLineHeight: 0
+    HeadingType: 0
+    Indentation: 0
+    KeepLinesTogether: 0
+    KeepWithNext: 0
+    LeftMargin: 1000
+    Level: 0
+    LineSpacing: 70
+    LineSpacingType: 0
+    LineWrap: 0
+    NextSpacing: 0
+    Numbering: null
+    PagebreakBefore: 0
+    PrevSpacing: 600
+    RightMargin: 0
+    SnapToGrid: 1
+    TailType: null
+    TextAlignment: 0
+    WidowOrphan: 0
+  aca62542-e77e-11f0-aeed-5084928a150f:
+  - Bold: 0
+    DiacSymMark: 0
+    Emboss: 0
+    Engrave: 0
+    FaceNameHangul: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameHanja: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameJapanese: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameLatin: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameOther: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameSymbol: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameUser: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FontTypeHangul: 1
+    FontTypeHanja: 1
+    FontTypeJapanese: 1
+    FontTypeLatin: 1
+    FontTypeOther: 1
+    FontTypeSymbol: 1
+    FontTypeUser: 1
+    Height: 1400
+    Italic: 0
+    OffsetHangul: 0
+    OffsetHanja: 0
+    OffsetJapanese: 0
+    OffsetLatin: 0
+    OffsetOther: 0
+    OffsetSymbol: 0
+    OffsetUser: 0
+    OutlineType: 0
+    RatioHangul: 105
+    RatioHanja: 105
+    RatioJapanese: 105
+    RatioLatin: 105
+    RatioOther: 105
+    RatioSymbol: 105
+    RatioUser: 105
+    ShadeColor: 4294967295
+    ShadowColor: 12632256
+    ShadowOffsetX: 10
+    ShadowOffsetY: 10
+    ShadowType: 0
+    SizeHangul: 100
+    SizeHanja: 100
+    SizeJapanese: 100
+    SizeLatin: 100
+    SizeOther: 100
+    SizeSymbol: 100
+    SizeUser: 100
+    SmallCaps: 0
+    SpacingHangul: 0
+    SpacingHanja: 0
+    SpacingJapanese: 0
+    SpacingLatin: 0
+    SpacingOther: 0
+    SpacingSymbol: 0
+    SpacingUser: 0
+    StrikeOutType: 0
+    SubScript: 0
+    SuperScript: 0
+    TextColor: 0
+    UnderlineColor: 0
+    UnderlineShape: 0
+    UnderlineType: 0
+    UseFontSpace: 1
+    UseKerning: 0
+  - AlignType: 1
+    BorderConnect: 0
+    BorderOffsetBottom: 0
+    BorderOffsetLeft: 0
+    BorderOffsetRight: 0
+    BorderOffsetTop: 0
+    BorderText: 0
+    BreakLatinWord: 0
+    BreakNonLatinWord: 0
+    Bullet: null
+    Condense: 20
+    FontLineHeight: 0
+    HeadingType: 0
+    Indentation: 0
+    KeepLinesTogether: 0
+    KeepWithNext: 0
+    LeftMargin: 0
+    Level: 0
+    LineSpacing: 140
+    LineSpacingType: 0
+    LineWrap: 0
+    NextSpacing: 0
+    Numbering: null
+    PagebreakBefore: 0
+    PrevSpacing: 0
+    RightMargin: 0
+    SnapToGrid: 0
+    TailType: null
+    TextAlignment: 0
+    WidowOrphan: 0
+  e352a4e7-e77e-11f0-97ae-5084928a150f:
+  - Bold: 0
+    DiacSymMark: 0
+    Emboss: 0
+    Engrave: 0
+    FaceNameHangul: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameHanja: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameJapanese: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameLatin: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameOther: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameSymbol: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FaceNameUser: "KoPub\uB3CB\uC6C0\uCCB4 Bold"
+    FontTypeHangul: 1
+    FontTypeHanja: 1
+    FontTypeJapanese: 1
+    FontTypeLatin: 1
+    FontTypeOther: 1
+    FontTypeSymbol: 1
+    FontTypeUser: 1
+    Height: 1600
+    Italic: 0
+    OffsetHangul: 0
+    OffsetHanja: 0
+    OffsetJapanese: 0
+    OffsetLatin: 0
+    OffsetOther: 0
+    OffsetSymbol: 0
+    OffsetUser: 0
+    OutlineType: 0
+    RatioHangul: 105
+    RatioHanja: 105
+    RatioJapanese: 105
+    RatioLatin: 105
+    RatioOther: 105
+    RatioSymbol: 105
+    RatioUser: 105
+    ShadeColor: 4294967295
+    ShadowColor: 12632256
+    ShadowOffsetX: 10
+    ShadowOffsetY: 10
+    ShadowType: 0
+    SizeHangul: 100
+    SizeHanja: 100
+    SizeJapanese: 100
+    SizeLatin: 100
+    SizeOther: 100
+    SizeSymbol: 100
+    SizeUser: 100
+    SmallCaps: 0
+    SpacingHangul: 0
+    SpacingHanja: 0
+    SpacingJapanese: 0
+    SpacingLatin: 0
+    SpacingOther: 0
+    SpacingSymbol: 0
+    SpacingUser: 0
+    StrikeOutType: 0
+    SubScript: 0
+    SuperScript: 0
+    TextColor: 0
+    UnderlineColor: 0
+    UnderlineShape: 0
+    UnderlineType: 0
+    UseFontSpace: 1
+    UseKerning: 0
+  - AlignType: 1
+    BorderConnect: 0
+    BorderOffsetBottom: 0
+    BorderOffsetLeft: 0
+    BorderOffsetRight: 0
+    BorderOffsetTop: 0
+    BorderText: 0
+    BreakLatinWord: 0
+    BreakNonLatinWord: 0
+    Bullet: null
+    Condense: 20
+    FontLineHeight: 0
+    HeadingType: 0
+    Indentation: 0
+    KeepLinesTogether: 0
+    KeepWithNext: 0
+    LeftMargin: 0
+    Level: 0
+    LineSpacing: 140
+    LineSpacingType: 0
+    LineWrap: 0
+    NextSpacing: 0
+    Numbering: null
+    PagebreakBefore: 0
+    PrevSpacing: 0
+    RightMargin: 0
+    SnapToGrid: 0
+    TailType: null
+    TextAlignment: 0
+    WidowOrphan: 0
+tab: features

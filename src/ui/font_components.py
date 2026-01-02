@@ -6,7 +6,7 @@ import tkinter as tk
 import customtkinter as ctk
 from customtkinter import CTkFont
 from uuid import uuid1
-from typing import Dict, Any
+from typing import Dict, Any, Union
 
 from hwpapi.parametersets import CharShape, ParaShape
 from hwpapi.core import App
@@ -209,8 +209,27 @@ class FontStyleBtns(ctk.CTkFrame):
         idx = str(uuid1())
         
         font_styles = self.settings.font_styles
-        font_styles[idx] = (charshape.to_dict(), parashape.to_dict())
+        font_styles[idx] = (
+            self._yaml_safe_dict(charshape.to_dict()),
+            self._yaml_safe_dict(parashape.to_dict()),
+        )
         self.settings.font_styles = font_styles
         self.settings.save_settings()
 
         self._create_font_style_button(idx, charshape, parashape)
+
+    @staticmethod
+    def _yaml_safe_dict(data: Dict[str, Any]) -> Dict[str, Union[str, int, float, bool, None, list]]:
+        """Filter a parameterset dict to YAML-safe primitive values."""
+        safe: Dict[str, Any] = {}
+
+        def is_primitive(val: Any) -> bool:
+            return isinstance(val, (str, int, float, bool)) or val is None
+
+        for key, value in data.items():
+            if is_primitive(value):
+                safe[key] = value
+            elif isinstance(value, (list, tuple)) and all(is_primitive(v) for v in value):
+                safe[key] = list(value)
+            # Skip non-serializable entries (COM wrappers, nested ParameterSets, etc.)
+        return safe
