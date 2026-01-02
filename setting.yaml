@@ -1,4 +1,5 @@
-app_width: 800
+app_version: 0.4.0.1
+app_width: 816
 font_styles:
   a5ed4b1a-e77e-11f0-b1be-5084928a150f:
   - Bold: 0
@@ -285,4 +286,4 @@ font_styles:
     TailType: null
     TextAlignment: 0
     WidowOrphan: 0
-tab: features
+tab: templates

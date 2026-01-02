@@ -3,10 +3,29 @@
 Application constants and configuration values.
 """
 from pathlib import Path
+import yaml
 
 # Application metadata
-VERSION = "0.3.3"
+DEFAULT_VERSION = "0.3.3"
 APP_NAME = "Hwp Helper"
+
+
+def _load_version_from_settings(settings_path: Path = Path("setting.yaml")) -> str:
+    """
+    Read version from setting.yaml if available, otherwise use DEFAULT_VERSION.
+    This lets you bump the app version in one place without changing code.
+    """
+    try:
+        if settings_path.exists():
+            with open(settings_path, encoding="utf-8") as f:
+                data = yaml.safe_load(f) or {}
+            return str(data.get("app_version") or DEFAULT_VERSION)
+    except Exception:
+        pass
+    return DEFAULT_VERSION
+
+
+VERSION = _load_version_from_settings()
 
 # Directory paths
 TEMPLATES_DIR = Path("templates")

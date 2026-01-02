@@ -5,7 +5,7 @@ Configuration management for the application.
 import yaml
 from pathlib import Path
 from typing import Dict, Any, Optional
-from .constants import SETTINGS_FILE, DEFAULT_APP_WIDTH
+from .constants import SETTINGS_FILE, DEFAULT_APP_WIDTH, DEFAULT_VERSION
 
 
 class SettingsManager:
@@ -58,6 +58,7 @@ class SettingsManager:
         return {
             "tab": "features",
             "app_width": DEFAULT_APP_WIDTH,
+            "app_version": DEFAULT_VERSION,
             "font_styles": {},
             "last_category": None
         }
