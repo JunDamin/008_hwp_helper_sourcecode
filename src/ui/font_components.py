@@ -8,7 +8,7 @@ from customtkinter import CTkFont
 from uuid import uuid1
 from typing import Dict, Any
 
-from hwpapi.classes import CharShape, ParaShape
+from hwpapi.parametersets import CharShape, ParaShape
 from hwpapi.core import App
 
 from .base_components import CollapsibleFrame, ToolTip
@@ -33,26 +33,28 @@ class FontDisplay(ctk.CTkFrame):
 
     def _create_hangul_font(self, charshape: CharShape) -> CTkFont:
         """Create a font object based on the character shape properties."""
+        font_family = getattr(charshape, "FaceNameHangul", "나눔고딕")
+        size_pt = getattr(charshape, "Height", 1000) / 100 if getattr(charshape, "Height", None) else 10
         return CTkFont(
-            family=charshape.hangul_font,
-            size=max(int(charshape.fontsize), 10),
-            weight="bold" if charshape.bold else "normal",
-            slant="italic" if charshape.italic else "roman",
-            underline=1 if charshape.underline_type else 0,
-            overstrike=1 if charshape.strike_out_type else 0,
+            family=font_family,
+            size=max(int(size_pt), 10),
+            weight="bold" if getattr(charshape, "Bold", 0) else "normal",
+            slant="italic" if getattr(charshape, "Italic", 0) else "roman",
+            underline=1 if getattr(charshape, "UnderlineType", 0) else 0,
+            overstrike=1 if getattr(charshape, "StrikeOutType", 0) else 0,
         )
 
     def _create_hangul_label(self, hangul_font: CTkFont):
         """Create and display the label for Hangul font."""
-        hangul = ctk.CTkLabel(self, text=self.charshape.hangul_font, font=hangul_font)
+        hangul = ctk.CTkLabel(self, text=getattr(self.charshape, "FaceNameHangul", ""), font=hangul_font)
         hangul.grid(row=0, column=0, rowspan=2, padx=3)
 
     def _create_char_info_label(self, hangul_font: CTkFont):
         """Create and display the label for character style information."""
         char_info_text = (
-            f"{self.charshape.fontsize:.01f}pt, "
-            f"장평 {self.charshape.ratio}%, "
-            f"자간 {self.charshape.spacing}%"
+            f"{(getattr(self.charshape, 'Height', 1000)/100):.01f}pt, "
+            f"장평 {getattr(self.charshape, 'RatioHangul', 100)}%, "
+            f"자간 {getattr(self.charshape, 'SpacingHangul', 0)}%"
         )
         char_info = ctk.CTkLabel(self, text=char_info_text, font=hangul_font)
         char_info.grid(row=0, column=1, padx=5, pady=3)
@@ -60,8 +62,8 @@ class FontDisplay(ctk.CTkFrame):
     def _create_paragraph_label(self, hangul_font: CTkFont):
         """Create and display the label for paragraph style information."""
         paragraph_text = (
-            f"들여쓰기: {self.parashape.indentation}, "
-            f"줄간격: {self.parashape.line_spacing}"
+            f"들여쓰기: {getattr(self.parashape, 'Indentation', 0)}, "
+            f"줄간격: {getattr(self.parashape, 'LineSpacing', 0)}"
         )
         paragraph = ctk.CTkLabel(self, text=paragraph_text, font=hangul_font)
         paragraph.grid(row=1, column=1, padx=5, pady=3)
@@ -83,8 +85,8 @@ class FontStyleBtn(ctk.CTkFrame):
 
     def _prepare_charshape(self, charshape: CharShape) -> CharShape:
         """Prepare the CharShape object by resetting certain attributes."""
-        charshape.super_script = 0
-        charshape.sub_script = 0
+        charshape.SuperScript = 0
+        charshape.SubScript = 0
         return charshape
 
     def _setup_ui(self):
@@ -187,8 +189,10 @@ class FontStyleBtns(ctk.CTkFrame):
 
     def _create_shapes_from_dict(self, font_style: list) -> tuple:
         """Create CharShape and ParaShape objects from saved font style."""
-        charshape = CharShape().fromdict(font_style[0])
-        parashape = ParaShape().fromdict(font_style[1])
+        charshape = CharShape()
+        charshape.update(font_style[0])
+        parashape = ParaShape()
+        parashape.update(font_style[1])
         return charshape, parashape
 
     def _create_font_style_button(self, idx: str, charshape: CharShape, parashape: ParaShape):
@@ -205,7 +209,7 @@ class FontStyleBtns(ctk.CTkFrame):
         idx = str(uuid1())
         
         font_styles = self.settings.font_styles
-        font_styles[idx] = (charshape.todict(), parashape.todict())
+        font_styles[idx] = (charshape.to_dict(), parashape.to_dict())
         self.settings.font_styles = font_styles
         self.settings.save_settings()
 

@@ -59,9 +59,8 @@ class MainWindow(ctk.CTk):
         ai_image_path = get_resource_path(str(AI_IMAGE_PATH))
         if ai_image_path and Path(ai_image_path).exists():
             try:
-                icon_image = ImageTk.PhotoImage(
-                    Image.open(ai_image_path).resize((50, 50))
-                )
+                img = Image.open(ai_image_path).resize((50, 50))
+                icon_image = ctk.CTkImage(light_image=img, dark_image=img, size=(50, 50))
                 icon = ctk.CTkLabel(self.menu, image=icon_image, text="")
                 icon.image = icon_image  # keep a reference
                 icon.pack(side=tk.LEFT, padx=5, pady=5)

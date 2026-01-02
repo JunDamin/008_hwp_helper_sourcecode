@@ -190,17 +190,22 @@ def check_app(app):
         app.api.PageCount
         return app
     except (pywintypes.com_error, AttributeError) as e:
-        run_hwp()
-        while True:
-            engines = Engines()
-            if len(engines) < 1:
-                sleep(1)
-                continue
-            if isinstance(app, App):
-                app.engine = engines[0]
-                break
-            app = App(dll_path=r"bin/FilePathCheckerModuleExample.dll")
-            break
+        app = None
+
+    run_hwp()
+    for _ in range(30):  # ~30s max wait
+        engines = Engines()
+        if len(engines) < 1:
+            sleep(1)
+            continue
+        if isinstance(app, App):
+            app.engine = engines[0]
+        else:
+            # Use hwpapi defaults so it can locate its bundled DLL automatically
+            app = App(engine=engines[0])
+        break
+    else:
+        raise RuntimeError("HWP engine not found after waiting 30 seconds. Please launch HWP manually and retry.")
     return app
     
 
